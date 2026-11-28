@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Threat Research & OSINT** | [Mitel MiCollab CVE-2026-133323: AWV Command RCE](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-awv.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-awv.html) |
 | **Systems & Platform Engineering** | [Linux KVM CVE-2026-99312 Defense: SVM & Host Guide](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-defense-svm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-defense-svm.html) |
 | **Systems & Platform Engineering** | [Linux KVM CVE-2026-99312: AMD Nested SVM Escape](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-amd-nested-svm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-amd-nested-svm.html) |
 | **Offensive Security & Identity** | [SonicWall CVE-2026-19868 Defense: SAML & IdP Hunt](https://blogs.redwan.work/2026/11/sonicwall-cve-2026-19868-defense-saml.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/sonicwall-cve-2026-19868-defense-saml.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **DFIR & Architecture** | [VMware vCenter CVE-2026-123890: vmdir SRP-6a Bypass](https://blogs.redwan.work/2026/11/vmware-vcenter-cve-2026-123890-vmdir.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/vmware-vcenter-cve-2026-123890-vmdir.html) |
 | **Threat Research & OSINT** | [Ivanti CVE-2025-0282 Defense: RESURGE & ICT Hardening](https://blogs.redwan.work/2026/11/ivanti-cve-2025-0282-defense-resurge.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/ivanti-cve-2025-0282-defense-resurge.html) |
 | **Threat Research & OSINT** | [Ivanti Connect Secure CVE-2025-0282: IF-T/TLS RCE](https://blogs.redwan.work/2026/11/ivanti-connect-secure-cve-2025-0282-if.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/ivanti-connect-secure-cve-2025-0282-if.html) |
-| **Systems & Platform Engineering** | [Linux nf_tables Defense: CVE-2024-1086 Hardening](https://blogs.redwan.work/2026/11/linux-nftables-defense-cve-2024-1086.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/linux-nftables-defense-cve-2024-1086.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
