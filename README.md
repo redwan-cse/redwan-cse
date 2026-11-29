@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Threat Research & OSINT** | [Mitel MiCollab CVE-2026-133323 Defense: UC & WAF](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-defense.html) |
 | **Threat Research & OSINT** | [Mitel MiCollab CVE-2026-133323: AWV Command RCE](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-awv.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-awv.html) |
 | **Systems & Platform Engineering** | [Linux KVM CVE-2026-99312 Defense: SVM & Host Guide](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-defense-svm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-defense-svm.html) |
 | **Systems & Platform Engineering** | [Linux KVM CVE-2026-99312: AMD Nested SVM Escape](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-amd-nested-svm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-amd-nested-svm.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **DFIR & Architecture** | [vCenter CVE-2026-123890 Defense: vmdir & STS Hardening](https://blogs.redwan.work/2026/11/vcenter-cve-2026-123890-defense-vmdir.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/vcenter-cve-2026-123890-defense-vmdir.html) |
 | **DFIR & Architecture** | [VMware vCenter CVE-2026-123890: vmdir SRP-6a Bypass](https://blogs.redwan.work/2026/11/vmware-vcenter-cve-2026-123890-vmdir.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/vmware-vcenter-cve-2026-123890-vmdir.html) |
 | **Threat Research & OSINT** | [Ivanti CVE-2025-0282 Defense: RESURGE & ICT Hardening](https://blogs.redwan.work/2026/11/ivanti-cve-2025-0282-defense-resurge.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/ivanti-cve-2025-0282-defense-resurge.html) |
-| **Threat Research & OSINT** | [Ivanti Connect Secure CVE-2025-0282: IF-T/TLS RCE](https://blogs.redwan.work/2026/11/ivanti-connect-secure-cve-2025-0282-if.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/ivanti-connect-secure-cve-2025-0282-if.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
