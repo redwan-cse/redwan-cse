@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **AI Security** | [MONAI Label CVE-2026-133968: AI Path Traversal RCE](https://blogs.redwan.work/2026/11/monai-label-cve-2026-133968-ai-path.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/monai-label-cve-2026-133968-ai-path.html) |
 | **DFIR & Architecture** | [Outlook CVE-2026-124194 Defense: NTLM & EPA Guide](https://blogs.redwan.work/2026/11/outlook-cve-2026-124194-defense-ntlm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/outlook-cve-2026-124194-defense-ntlm.html) |
 | **Threat Research & OSINT** | [Mitel MiCollab CVE-2026-133323 Defense: UC & WAF](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-defense.html) |
 | **Threat Research & OSINT** | [Mitel MiCollab CVE-2026-133323: AWV Command RCE](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-awv.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-awv.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Cloud & Infra Security** | [NGINX2Root CVE-2026-123007: HTTP/2 Integer Underflow](https://blogs.redwan.work/2026/11/nginx2root-cve-2026-123007-http2.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/nginx2root-cve-2026-123007-http2.html) |
 | **AI Security** | [Langflow CVE-2026-93680: MCP Auth Bypass & RCE](https://blogs.redwan.work/2026/11/langflow-cve-2026-93680-mcp-auth-bypass.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/langflow-cve-2026-93680-mcp-auth-bypass.html) |
 | **DFIR & Architecture** | [vCenter CVE-2026-123890 Defense: vmdir & STS Hardening](https://blogs.redwan.work/2026/11/vcenter-cve-2026-123890-defense-vmdir.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/vcenter-cve-2026-123890-defense-vmdir.html) |
-| **DFIR & Architecture** | [VMware vCenter CVE-2026-123890: vmdir SRP-6a Bypass](https://blogs.redwan.work/2026/11/vmware-vcenter-cve-2026-123890-vmdir.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/vmware-vcenter-cve-2026-123890-vmdir.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
