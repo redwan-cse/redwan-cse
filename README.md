@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Cloud & Infra Security** | [GeoServer CVE-2026-129243 Defense: WFS & Key Guide](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-defense-wfs.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-defense-wfs.html) |
 | **Cloud & Infra Security** | [GeoServer CVE-2026-129243: Prefixed WFS RCE Chain](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-prefixed-wfs.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-prefixed-wfs.html) |
 | **AI Security** | [MONAI Label CVE-2026-133968: AI Path Traversal RCE](https://blogs.redwan.work/2026/11/monai-label-cve-2026-133968-ai-path.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/monai-label-cve-2026-133968-ai-path.html) |
 | **DFIR & Architecture** | [Outlook CVE-2026-124194 Defense: NTLM & EPA Guide](https://blogs.redwan.work/2026/11/outlook-cve-2026-124194-defense-ntlm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/outlook-cve-2026-124194-defense-ntlm.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **AI Security** | [Langflow CVE-2026-93680 Defense: MCP & Sandbox Guide](https://blogs.redwan.work/2026/11/langflow-cve-2026-93680-defense-mcp.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/langflow-cve-2026-93680-defense-mcp.html) |
 | **Cloud & Infra Security** | [NGINX2Root CVE-2026-123007 Defense: HTTP/2 & K8s](https://blogs.redwan.work/2026/11/nginx2root-cve-2026-123007-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/nginx2root-cve-2026-123007-defense.html) |
 | **Cloud & Infra Security** | [NGINX2Root CVE-2026-123007: HTTP/2 Integer Underflow](https://blogs.redwan.work/2026/11/nginx2root-cve-2026-123007-http2.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/nginx2root-cve-2026-123007-http2.html) |
-| **AI Security** | [Langflow CVE-2026-93680: MCP Auth Bypass & RCE](https://blogs.redwan.work/2026/11/langflow-cve-2026-93680-mcp-auth-bypass.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/langflow-cve-2026-93680-mcp-auth-bypass.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
