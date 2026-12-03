@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **DevSecOps** | [wfx-loot Defense: GitHub Actions & IAM Hardening](https://blogs.redwan.work/2026/12/wfx-loot-defense-github-actions-iam.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/wfx-loot-defense-github-actions-iam.html) |
 | **DevSecOps** | [wfx-loot GitHub Actions: CI Secret Stealer & Persistence](https://blogs.redwan.work/2026/12/wfx-loot-github-actions-ci-secret.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/wfx-loot-github-actions-ci-secret.html) |
 | **Cloud & Infra Security** | [GeoServer CVE-2026-129243 Defense: WFS & Key Guide](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-defense-wfs.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-defense-wfs.html) |
 | **Cloud & Infra Security** | [GeoServer CVE-2026-129243: Prefixed WFS RCE Chain](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-prefixed-wfs.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-prefixed-wfs.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **DevSecOps** | [Java4Shell CVE-2026-114938 Defense: JVM & CI/CD](https://blogs.redwan.work/2026/11/java4shell-cve-2026-114938-defense-jvm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/java4shell-cve-2026-114938-defense-jvm.html) |
 | **DevSecOps** | [Java4Shell CVE-2026-114938: Jenkins & OpenJDK RCE](https://blogs.redwan.work/2026/11/java4shell-cve-2026-114938-jenkins.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/java4shell-cve-2026-114938-jenkins.html) |
 | **AI Security** | [Langflow CVE-2026-93680 Defense: MCP & Sandbox Guide](https://blogs.redwan.work/2026/11/langflow-cve-2026-93680-defense-mcp.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/langflow-cve-2026-93680-defense-mcp.html) |
-| **Cloud & Infra Security** | [NGINX2Root CVE-2026-123007 Defense: HTTP/2 & K8s](https://blogs.redwan.work/2026/11/nginx2root-cve-2026-123007-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/nginx2root-cve-2026-123007-defense.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
