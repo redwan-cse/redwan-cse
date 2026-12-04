@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Systems & Platform Engineering** | [Linux Kernel CVE-2026-139281 Defense: IPv6 & nftables](https://blogs.redwan.work/2026/12/linux-kernel-cve-2026-139281-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/linux-kernel-cve-2026-139281-defense.html) |
 | **Systems & Platform Engineering** | [Linux Kernel CVE-2026-139281: IPv6 Conntrack Bypass](https://blogs.redwan.work/2026/12/linux-kernel-cve-2026-139281-ipv6.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/linux-kernel-cve-2026-139281-ipv6.html) |
 | **Offensive Security & Identity** | [SAP SAML2 CVE-2026-120017 Defense: Proxy & Trust](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-defense-proxy.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-defense-proxy.html) |
 | **DevSecOps** | [wfx-loot Defense: GitHub Actions & IAM Hardening](https://blogs.redwan.work/2026/12/wfx-loot-defense-github-actions-iam.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/wfx-loot-defense-github-actions-iam.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Systems & Platform Engineering** | [Linux KVM CVE-2026-99312: AMD Nested SVM Escape](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-amd-nested-svm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-amd-nested-svm.html) |
 | **Offensive Security & Identity** | [SonicWall CVE-2026-19868 Defense: SAML & IdP Hunt](https://blogs.redwan.work/2026/11/sonicwall-cve-2026-19868-defense-saml.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/sonicwall-cve-2026-19868-defense-saml.html) |
 | **Offensive Security & Identity** | [SonicWall CVE-2026-19868: SAML & MFA Auth Bypass](https://blogs.redwan.work/2026/11/sonicwall-cve-2026-19868-saml-mfa-auth.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/sonicwall-cve-2026-19868-saml-mfa-auth.html) |
-| **DevSecOps** | [Java4Shell CVE-2026-114938 Defense: JVM & CI/CD](https://blogs.redwan.work/2026/11/java4shell-cve-2026-114938-defense-jvm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/java4shell-cve-2026-114938-defense-jvm.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
