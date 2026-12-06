@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **DFIR & Architecture** | [Azure APIM CVE-2026-139934: Classic Tier & DFIR](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-classic-tier.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-classic-tier.html) |
 | **Threat Research & OSINT** | [Rejetto HFS CVE-2026-61500 Defense: Key & Relay](https://blogs.redwan.work/2026/12/rejetto-hfs-cve-2026-61500-defense-key.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/rejetto-hfs-cve-2026-61500-defense-key.html) |
 | **Threat Research & OSINT** | [Rejetto HFS CVE-2026-61500: PRNG Key Recovery & Relay](https://blogs.redwan.work/2026/12/rejetto-hfs-cve-2026-61500-prng-key.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/rejetto-hfs-cve-2026-61500-prng-key.html) |
 | **Systems & Platform Engineering** | [Linux Kernel CVE-2026-139281 Defense: IPv6 & nftables](https://blogs.redwan.work/2026/12/linux-kernel-cve-2026-139281-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/linux-kernel-cve-2026-139281-defense.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Threat Research & OSINT** | [Mitel MiCollab CVE-2026-133323 Defense: UC & WAF](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-defense.html) |
 | **Threat Research & OSINT** | [Mitel MiCollab CVE-2026-133323: AWV Command RCE](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-awv.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-awv.html) |
 | **Systems & Platform Engineering** | [Linux KVM CVE-2026-99312 Defense: SVM & Host Guide](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-defense-svm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-defense-svm.html) |
-| **Systems & Platform Engineering** | [Linux KVM CVE-2026-99312: AMD Nested SVM Escape](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-amd-nested-svm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-amd-nested-svm.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
