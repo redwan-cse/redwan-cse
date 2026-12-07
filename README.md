@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **AI Security** | [Docker Sandboxes CVE-2026-136998 Defense: Proxy & Kits](https://blogs.redwan.work/2026/12/docker-sandboxes-cve-2026-136998.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/docker-sandboxes-cve-2026-136998.html) |
 | **AI Security** | [Docker Sandboxes CVE-2026-136998: AI Key Proxy Leak](https://blogs.redwan.work/2026/12/docker-sandboxes-cve-2026-136998-ai-key.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/docker-sandboxes-cve-2026-136998-ai-key.html) |
 | **DFIR & Architecture** | [Azure APIM CVE-2026-139934 Defense: Keys & VNet](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-defense-keys.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-defense-keys.html) |
 | **DFIR & Architecture** | [Azure APIM CVE-2026-139934: Classic Tier & DFIR](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-classic-tier.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-classic-tier.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Cloud & Infra Security** | [GeoServer CVE-2026-129243: Prefixed WFS RCE Chain](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-prefixed-wfs.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-prefixed-wfs.html) |
 | **AI Security** | [MONAI Label CVE-2026-133968: AI Path Traversal RCE](https://blogs.redwan.work/2026/11/monai-label-cve-2026-133968-ai-path.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/monai-label-cve-2026-133968-ai-path.html) |
 | **DFIR & Architecture** | [Outlook CVE-2026-124194 Defense: NTLM & EPA Guide](https://blogs.redwan.work/2026/11/outlook-cve-2026-124194-defense-ntlm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/outlook-cve-2026-124194-defense-ntlm.html) |
-| **Threat Research & OSINT** | [Mitel MiCollab CVE-2026-133323 Defense: UC & WAF](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-defense.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
