@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Offensive Security & Identity** | [CVE-2026-20961: Entra Connect Syncjacking Exploit](https://blogs.redwan.work/2026/12/cve-2026-20961-entra-connect.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-20961-entra-connect.html) |
 | **DevSecOps** | [HCSEC-2026-64 Defense: Terraform & CI/CD Hardening](https://blogs.redwan.work/2026/12/hcsec-2026-64-defense-terraform-cicd.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/hcsec-2026-64-defense-terraform-cicd.html) |
 | **Cloud & Infra Security** | [Apache mod_http2 CVE-2026-119618 Defense: 2.4.71](https://blogs.redwan.work/2026/12/apache-modhttp2-cve-2026-119618-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/apache-modhttp2-cve-2026-119618-defense.html) |
 | **Offensive Security & Identity** | [SAP SAML2 CVE-2026-120017: NetWeaver Auth Bypass](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-netweaver.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-netweaver.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Systems & Platform Engineering** | [Linux Kernel CVE-2026-139281: IPv6 Conntrack Bypass](https://blogs.redwan.work/2026/12/linux-kernel-cve-2026-139281-ipv6.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/linux-kernel-cve-2026-139281-ipv6.html) |
 | **Offensive Security & Identity** | [SAP SAML2 CVE-2026-120017 Defense: Proxy & Trust](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-defense-proxy.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-defense-proxy.html) |
 | **DevSecOps** | [wfx-loot Defense: GitHub Actions & IAM Hardening](https://blogs.redwan.work/2026/12/wfx-loot-defense-github-actions-iam.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/wfx-loot-defense-github-actions-iam.html) |
-| **DevSecOps** | [wfx-loot GitHub Actions: CI Secret Stealer & Persistence](https://blogs.redwan.work/2026/12/wfx-loot-github-actions-ci-secret.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/wfx-loot-github-actions-ci-secret.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
