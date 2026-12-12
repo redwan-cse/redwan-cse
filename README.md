@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Threat Research & OSINT** | [CVE-2026-145717 Defense: F5 BIG-IP APM Hardening](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-f5-big-ip-apm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-f5-big-ip-apm.html) |
 | **Threat Research & OSINT** | [CVE-2026-145717: F5 BIG-IP APM TMM Eval Injection](https://blogs.redwan.work/2026/12/cve-2026-145717-f5-big-ip-apm-tmm-eval.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-f5-big-ip-apm-tmm-eval.html) |
 | **Systems & Platform Engineering** | [CVE-2026-142748: NemesIIS IIS & ASP.NET RCE Chain](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-iis-aspnet-rce.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-iis-aspnet-rce.html) |
 | **DevSecOps** | [HCSEC-2026-64: HashiCorp CI Breach Exposes Signing Keys](https://blogs.redwan.work/2026/12/hcsec-2026-64-hashicorp-ci-breach.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/hcsec-2026-64-hashicorp-ci-breach.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **DFIR & Architecture** | [Azure APIM CVE-2026-139934 Defense: Keys & VNet](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-defense-keys.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-defense-keys.html) |
 | **DFIR & Architecture** | [Azure APIM CVE-2026-139934: Classic Tier & DFIR](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-classic-tier.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-classic-tier.html) |
 | **Threat Research & OSINT** | [Rejetto HFS CVE-2026-61500 Defense: Key & Relay](https://blogs.redwan.work/2026/12/rejetto-hfs-cve-2026-61500-defense-key.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/rejetto-hfs-cve-2026-61500-defense-key.html) |
-| **Threat Research & OSINT** | [Rejetto HFS CVE-2026-61500: PRNG Key Recovery & Relay](https://blogs.redwan.work/2026/12/rejetto-hfs-cve-2026-61500-prng-key.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/rejetto-hfs-cve-2026-61500-prng-key.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
