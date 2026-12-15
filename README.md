@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Cloud & Infrastructure Security** | [CVE-2026-126533: Kubernetes Control Plane Exploit](https://blogs.redwan.work/2026/12/cve-2026-126533-kubernetes-control.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-kubernetes-control.html) |
 | **AI Security** | [CVE-2026-144435 Defense: F5 AI Guardrails Hardening](https://blogs.redwan.work/2026/12/cve-2026-144435-defense-f5-ai.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-144435-defense-f5-ai.html) |
 | **AI Security** | [CVE-2026-144435: F5 AI Guardrails SSRF Exploit](https://blogs.redwan.work/2026/12/cve-2026-144435-f5-ai-guardrails-ssrf.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-144435-f5-ai-guardrails-ssrf.html) |
 | **DFIR & Architecture** | [CVE-2026-147577 Defense: FortiManager Hardening](https://blogs.redwan.work/2026/12/cve-2026-147577-defense-fortimanager.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-147577-defense-fortimanager.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Cloud & Infra Security** | [Apache mod_http2 CVE-2026-119618 Defense: 2.4.71](https://blogs.redwan.work/2026/12/apache-modhttp2-cve-2026-119618-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/apache-modhttp2-cve-2026-119618-defense.html) |
 | **Offensive Security & Identity** | [SAP SAML2 CVE-2026-120017: NetWeaver Auth Bypass](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-netweaver.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-netweaver.html) |
 | **Cloud & Infra Security** | [Apache mod_http2 CVE-2026-119618: HTTP/2 Race RCE](https://blogs.redwan.work/2026/12/apache-modhttp2-cve-2026-119618-http2.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/apache-modhttp2-cve-2026-119618-http2.html) |
-| **AI Security** | [Docker Sandboxes CVE-2026-136998 Defense: Proxy & Kits](https://blogs.redwan.work/2026/12/docker-sandboxes-cve-2026-136998.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/docker-sandboxes-cve-2026-136998.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
