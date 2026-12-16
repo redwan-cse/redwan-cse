@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **DevSecOps** | [CVE-2026-140097: Vite Dev Server RCE & Havoc C2](https://blogs.redwan.work/2026/12/cve-2026-140097-vite-dev-server-rce.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-140097-vite-dev-server-rce.html) |
 | **Cloud & Infrastructure Security** | [CVE-2026-126533 Defense: Kubernetes Hardening Guide](https://blogs.redwan.work/2026/12/cve-2026-126533-defense-kubernetes.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-defense-kubernetes.html) |
 | **Cloud & Infrastructure Security** | [CVE-2026-126533: Kubernetes Control Plane Exploit](https://blogs.redwan.work/2026/12/cve-2026-126533-kubernetes-control.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-kubernetes-control.html) |
 | **AI Security** | [CVE-2026-144435 Defense: F5 AI Guardrails Hardening](https://blogs.redwan.work/2026/12/cve-2026-144435-defense-f5-ai.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-144435-defense-f5-ai.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Offensive Security & Identity** | [CVE-2026-20961: Entra Connect Syncjacking Exploit](https://blogs.redwan.work/2026/12/cve-2026-20961-entra-connect.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-20961-entra-connect.html) |
 | **DevSecOps** | [HCSEC-2026-64 Defense: Terraform & CI/CD Hardening](https://blogs.redwan.work/2026/12/hcsec-2026-64-defense-terraform-cicd.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/hcsec-2026-64-defense-terraform-cicd.html) |
 | **Cloud & Infra Security** | [Apache mod_http2 CVE-2026-119618 Defense: 2.4.71](https://blogs.redwan.work/2026/12/apache-modhttp2-cve-2026-119618-defense.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/apache-modhttp2-cve-2026-119618-defense.html) |
-| **Offensive Security & Identity** | [SAP SAML2 CVE-2026-120017: NetWeaver Auth Bypass](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-netweaver.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-netweaver.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
