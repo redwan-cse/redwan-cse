@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Threat Research & OSINT** | [CVE-2026-142748 Defense: IIS & ASP.NET Hardening](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-iis-aspnet.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-iis-aspnet.html) |
 | **Threat Research & OSINT** | [CVE-2026-142748: NemesIIS Worm & ASP.NET RCE Chain](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-worm-aspnet.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-worm-aspnet.html) |
 | **Systems & Platform Engineering** | [CVE-2026-52910 Defense: Linux Kernel BPF Hardening](https://blogs.redwan.work/2026/12/cve-2026-52910-defense-linux-kernel-bpf.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-52910-defense-linux-kernel-bpf.html) |
 | **Systems & Platform Engineering** | [CVE-2026-52910: Linux Kernel cBPF Reuseport UAF](https://blogs.redwan.work/2026/12/cve-2026-52910-linux-kernel-cbpf.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-52910-linux-kernel-cbpf.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **AI Security** | [CVE-2026-144435: F5 AI Guardrails SSRF Exploit](https://blogs.redwan.work/2026/12/cve-2026-144435-f5-ai-guardrails-ssrf.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-144435-f5-ai-guardrails-ssrf.html) |
 | **DFIR & Architecture** | [CVE-2026-147577 Defense: FortiManager Hardening](https://blogs.redwan.work/2026/12/cve-2026-147577-defense-fortimanager.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-147577-defense-fortimanager.html) |
 | **DFIR & Architecture** | [CVE-2026-147577: FortiManager Auth Bypass & DFIR](https://blogs.redwan.work/2026/12/cve-2026-147577-fortimanager-auth.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-147577-fortimanager-auth.html) |
-| **Threat Research & OSINT** | [CVE-2026-145717 Defense: F5 BIG-IP APM Hardening](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-f5-big-ip-apm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-f5-big-ip-apm.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
