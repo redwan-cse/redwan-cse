@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **AI Security** | [LiteLLM Proxy Security: 5 Flaws & Key Theft Risk](https://blogs.redwan.work/2026/12/litellm-proxy-security-5-flaws-key.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/litellm-proxy-security-5-flaws-key.html) |
 | **DFIR & Architecture** | [CVE-2026-145717 Defense: BIG-IP APM Hardening](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-big-ip-apm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-big-ip-apm.html) |
 | **DFIR & Architecture** | [CVE-2026-145717: F5 BIG-IP APM TMM Eval Injection](https://blogs.redwan.work/2026/12/cve-2026-145717-f5-big-ip-apm-tmm-eval.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-f5-big-ip-apm-tmm-eval.html) |
 | **Threat Research & OSINT** | [CVE-2026-142748 Defense: IIS & ASP.NET Hardening](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-iis-aspnet.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-iis-aspnet.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Cloud & Infrastructure Security** | [CVE-2026-126533 Defense: Kubernetes Hardening Guide](https://blogs.redwan.work/2026/12/cve-2026-126533-defense-kubernetes.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-defense-kubernetes.html) |
 | **Cloud & Infrastructure Security** | [CVE-2026-126533: Kubernetes Control Plane Exploit](https://blogs.redwan.work/2026/12/cve-2026-126533-kubernetes-control.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-kubernetes-control.html) |
 | **AI Security** | [CVE-2026-144435 Defense: F5 AI Guardrails Hardening](https://blogs.redwan.work/2026/12/cve-2026-144435-defense-f5-ai.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-144435-defense-f5-ai.html) |
-| **AI Security** | [CVE-2026-144435: F5 AI Guardrails SSRF Exploit](https://blogs.redwan.work/2026/12/cve-2026-144435-f5-ai-guardrails-ssrf.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-144435-f5-ai-guardrails-ssrf.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
