@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Cloud & Infrastructure Security** | [CVE-2026-153060: Kubernetes CAPZ Azure Key Theft](https://blogs.redwan.work/2026/12/cve-2026-153060-kubernetes-capz-azure.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-153060-kubernetes-capz-azure.html) |
 | **AI Security** | [LiteLLM Proxy Defense: AI Gateway Key Hardening](https://blogs.redwan.work/2026/12/litellm-proxy-defense-ai-gateway-key.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/litellm-proxy-defense-ai-gateway-key.html) |
 | **AI Security** | [LiteLLM Proxy Security: 5 Flaws & Key Theft Risk](https://blogs.redwan.work/2026/12/litellm-proxy-security-5-flaws-key.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/litellm-proxy-security-5-flaws-key.html) |
 | **DFIR & Architecture** | [CVE-2026-145717 Defense: BIG-IP APM Hardening](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-big-ip-apm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-big-ip-apm.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Systems & Platform Engineering** | [CVE-2026-142748 Defense: NemesIIS IIS & ASP.NET Guide](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-nemesiis-iis.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-nemesiis-iis.html) |
 | **DevSecOps** | [CVE-2026-140097: Vite Dev Server RCE & Havoc C2](https://blogs.redwan.work/2026/12/cve-2026-140097-vite-dev-server-rce.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-140097-vite-dev-server-rce.html) |
 | **Cloud & Infrastructure Security** | [CVE-2026-126533 Defense: Kubernetes Hardening Guide](https://blogs.redwan.work/2026/12/cve-2026-126533-defense-kubernetes.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-defense-kubernetes.html) |
-| **Cloud & Infrastructure Security** | [CVE-2026-126533: Kubernetes Control Plane Exploit](https://blogs.redwan.work/2026/12/cve-2026-126533-kubernetes-control.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-kubernetes-control.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
