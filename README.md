@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Offensive Security & Identity** | [CVE-2026-132566: Windows Kerberos RCE Analysis](https://blogs.redwan.work/2026/12/cve-2026-132566-windows-kerberos-rce.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-132566-windows-kerberos-rce.html) |
 | **DevSecOps** | [pymilvus 3.0.6 Defense: PyPI Pipeline Hardening](https://blogs.redwan.work/2026/12/pymilvus-306-defense-pypi-pipeline.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/pymilvus-306-defense-pypi-pipeline.html) |
 | **Cloud & Infrastructure Security** | [CVE-2026-153060 Defense: K8s CAPZ & Azure Hardening](https://blogs.redwan.work/2026/12/cve-2026-153060-defense-k8s-capz-azure.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-153060-defense-k8s-capz-azure.html) |
 | **Cloud & Infrastructure Security** | [CVE-2026-153060: Kubernetes CAPZ Azure Key Theft](https://blogs.redwan.work/2026/12/cve-2026-153060-kubernetes-capz-azure.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-153060-kubernetes-capz-azure.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Offensive Security & Identity** | [CVE-2026-123903 Defense: vCenter & vmdir Hardening](https://blogs.redwan.work/2026/12/cve-2026-123903-defense-vcenter-vmdir.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-123903-defense-vcenter-vmdir.html) |
 | **Offensive Security & Identity** | [CVE-2026-123903: vCenter vmdir LDAP Auth Bypass](https://blogs.redwan.work/2026/12/cve-2026-123903-vcenter-vmdir-ldap-auth.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-123903-vcenter-vmdir-ldap-auth.html) |
 | **DevSecOps** | [CVE-2026-140097 Defense: Vite Dev Server Hardening](https://blogs.redwan.work/2026/12/cve-2026-140097-defense-vite-dev-server.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-140097-defense-vite-dev-server.html) |
-| **Systems & Platform Engineering** | [CVE-2026-142748 Defense: NemesIIS IIS & ASP.NET Guide](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-nemesiis-iis.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-nemesiis-iis.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
