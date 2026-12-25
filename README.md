@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Systems & Platform Engineering** | [CVE-2026-145930 Defense: Dirty Wrap Hardening](https://blogs.redwan.work/2026/12/cve-2026-145930-defense-dirty-wrap.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145930-defense-dirty-wrap.html) |
 | **Systems & Platform Engineering** | [CVE-2026-145930: Dirty Wrap Linux kTLS Root Flaw](https://blogs.redwan.work/2026/12/cve-2026-145930-dirty-wrap-linux-ktls.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145930-dirty-wrap-linux-ktls.html) |
 | **Offensive Security & Identity** | [CVE-2026-132566 Defense: Kerberos DC Hardening](https://blogs.redwan.work/2026/12/cve-2026-132566-defense-kerberos-dc.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-132566-defense-kerberos-dc.html) |
 | **Offensive Security & Identity** | [CVE-2026-132566: Windows Kerberos RCE Analysis](https://blogs.redwan.work/2026/12/cve-2026-132566-windows-kerberos-rce.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-132566-windows-kerberos-rce.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Threat Research & OSINT** | [CVE-2026-142748: NemesIIS Worm & ASP.NET RCE Chain](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-worm-aspnet.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-worm-aspnet.html) |
 | **Systems & Platform Engineering** | [CVE-2026-52910 Defense: Linux Kernel BPF Hardening](https://blogs.redwan.work/2026/12/cve-2026-52910-defense-linux-kernel-bpf.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-52910-defense-linux-kernel-bpf.html) |
 | **Systems & Platform Engineering** | [CVE-2026-52910: Linux Kernel cBPF Reuseport UAF](https://blogs.redwan.work/2026/12/cve-2026-52910-linux-kernel-cbpf.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-52910-linux-kernel-cbpf.html) |
-| **Offensive Security & Identity** | [CVE-2026-123903 Defense: vCenter & vmdir Hardening](https://blogs.redwan.work/2026/12/cve-2026-123903-defense-vcenter-vmdir.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-123903-defense-vcenter-vmdir.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
