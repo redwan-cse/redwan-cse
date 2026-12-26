@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Threat Research & OSINT** | [CVE-2026-138442 Defense: ServiceNow Hardening](https://blogs.redwan.work/2026/12/cve-2026-138442-defense-servicenow.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-138442-defense-servicenow.html) |
 | **Threat Research & OSINT** | [CVE-2026-138442: ServiceNow Zero-Day & KEV Brief](https://blogs.redwan.work/2026/12/cve-2026-138442-servicenow-zero-day-kev.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-138442-servicenow-zero-day-kev.html) |
 | **Systems & Platform Engineering** | [CVE-2026-145930 Defense: Dirty Wrap Hardening](https://blogs.redwan.work/2026/12/cve-2026-145930-defense-dirty-wrap.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145930-defense-dirty-wrap.html) |
 | **Systems & Platform Engineering** | [CVE-2026-145930: Dirty Wrap Linux kTLS Root Flaw](https://blogs.redwan.work/2026/12/cve-2026-145930-dirty-wrap-linux-ktls.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145930-dirty-wrap-linux-ktls.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **DFIR & Architecture** | [CVE-2026-145717: F5 BIG-IP APM TMM Eval Injection](https://blogs.redwan.work/2026/12/cve-2026-145717-f5-big-ip-apm-tmm-eval.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-f5-big-ip-apm-tmm-eval.html) |
 | **Threat Research & OSINT** | [CVE-2026-142748 Defense: IIS & ASP.NET Hardening](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-iis-aspnet.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-iis-aspnet.html) |
 | **Threat Research & OSINT** | [CVE-2026-142748: NemesIIS Worm & ASP.NET RCE Chain](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-worm-aspnet.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-worm-aspnet.html) |
-| **Systems & Platform Engineering** | [CVE-2026-52910 Defense: Linux Kernel BPF Hardening](https://blogs.redwan.work/2026/12/cve-2026-52910-defense-linux-kernel-bpf.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-52910-defense-linux-kernel-bpf.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
