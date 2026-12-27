@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **DFIR & Architecture** | [CVE-2026-156441: CatDV Zero-Day DFIR Analysis](https://blogs.redwan.work/2026/12/cve-2026-156441-catdv-zero-day-dfir.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-156441-catdv-zero-day-dfir.html) |
 | **Threat Research & OSINT** | [CVE-2026-138442 Defense: ServiceNow Hardening](https://blogs.redwan.work/2026/12/cve-2026-138442-defense-servicenow.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-138442-defense-servicenow.html) |
 | **Threat Research & OSINT** | [CVE-2026-138442: ServiceNow Zero-Day & KEV Brief](https://blogs.redwan.work/2026/12/cve-2026-138442-servicenow-zero-day-kev.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-138442-servicenow-zero-day-kev.html) |
 | **Systems & Platform Engineering** | [CVE-2026-145930 Defense: Dirty Wrap Hardening](https://blogs.redwan.work/2026/12/cve-2026-145930-defense-dirty-wrap.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145930-defense-dirty-wrap.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **DFIR & Architecture** | [CVE-2026-145717 Defense: BIG-IP APM Hardening](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-big-ip-apm.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-big-ip-apm.html) |
 | **DFIR & Architecture** | [CVE-2026-145717: F5 BIG-IP APM TMM Eval Injection](https://blogs.redwan.work/2026/12/cve-2026-145717-f5-big-ip-apm-tmm-eval.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-f5-big-ip-apm-tmm-eval.html) |
 | **Threat Research & OSINT** | [CVE-2026-142748 Defense: IIS & ASP.NET Hardening](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-iis-aspnet.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-iis-aspnet.html) |
-| **Threat Research & OSINT** | [CVE-2026-142748: NemesIIS Worm & ASP.NET RCE Chain](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-worm-aspnet.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-worm-aspnet.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
