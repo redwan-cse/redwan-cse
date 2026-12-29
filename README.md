@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Cloud & Infrastructure Security** | [CVE-2026-160651: sshpiper K8s SSH Auth Bypass](https://blogs.redwan.work/2026/12/cve-2026-160651-sshpiper-k8s-ssh-auth.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-160651-sshpiper-k8s-ssh-auth.html) |
 | **AI Security** | [CVE-2026-160675 Defense: Magic & MCP Hardening](https://blogs.redwan.work/2026/12/cve-2026-160675-defense-magic-mcp.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-160675-defense-magic-mcp.html) |
 | **AI Security** | [CVE-2026-160675: Magic MCP Root Takeover Flaw](https://blogs.redwan.work/2026/12/cve-2026-160675-magic-mcp-root-takeover.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-160675-magic-mcp-root-takeover.html) |
 | **DFIR & Architecture** | [CVE-2026-156441 Defense: CatDV Recovery Guide](https://blogs.redwan.work/2026/12/cve-2026-156441-defense-catdv-recovery.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-156441-defense-catdv-recovery.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Cloud & Infrastructure Security** | [CVE-2026-153060 Defense: K8s CAPZ & Azure Hardening](https://blogs.redwan.work/2026/12/cve-2026-153060-defense-k8s-capz-azure.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-153060-defense-k8s-capz-azure.html) |
 | **Cloud & Infrastructure Security** | [CVE-2026-153060: Kubernetes CAPZ Azure Key Theft](https://blogs.redwan.work/2026/12/cve-2026-153060-kubernetes-capz-azure.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-153060-kubernetes-capz-azure.html) |
 | **AI Security** | [LiteLLM Proxy Defense: AI Gateway Key Hardening](https://blogs.redwan.work/2026/12/litellm-proxy-defense-ai-gateway-key.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/litellm-proxy-defense-ai-gateway-key.html) |
-| **AI Security** | [LiteLLM Proxy Security: 5 Flaws & Key Theft Risk](https://blogs.redwan.work/2026/12/litellm-proxy-security-5-flaws-key.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/litellm-proxy-security-5-flaws-key.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
