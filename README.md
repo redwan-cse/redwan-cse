@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **DevSecOps** | [CVE-2026-159194 Defense: Forgejo CI Hardening](https://blogs.redwan.work/2026/12/cve-2026-159194-defense-forgejo-ci.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-159194-defense-forgejo-ci.html) |
 | **Cloud & Infrastructure Security** | [CVE-2026-160651 Defense: sshpiper K8s Hardening](https://blogs.redwan.work/2026/12/cve-2026-160651-defense-sshpiper-k8s.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-160651-defense-sshpiper-k8s.html) |
 | **DevSecOps** | [pymilvus 3.0.6 PyPI Attack: Bot & Pipeline Abuse](https://blogs.redwan.work/2026/12/pymilvus-306-pypi-attack-bot-pipeline.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/pymilvus-306-pypi-attack-bot-pipeline.html) |
 | **Cloud & Infrastructure Security** | [CVE-2026-160651: sshpiper K8s SSH Auth Bypass](https://blogs.redwan.work/2026/12/cve-2026-160651-sshpiper-k8s-ssh-auth.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-160651-sshpiper-k8s-ssh-auth.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Offensive Security & Identity** | [CVE-2026-132566 Defense: Kerberos DC Hardening](https://blogs.redwan.work/2026/12/cve-2026-132566-defense-kerberos-dc.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-132566-defense-kerberos-dc.html) |
 | **Offensive Security & Identity** | [CVE-2026-132566: Windows Kerberos RCE Analysis](https://blogs.redwan.work/2026/12/cve-2026-132566-windows-kerberos-rce.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-132566-windows-kerberos-rce.html) |
 | **DevSecOps** | [pymilvus 3.0.6 Defense: PyPI Pipeline Hardening](https://blogs.redwan.work/2026/12/pymilvus-306-defense-pypi-pipeline.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/pymilvus-306-defense-pypi-pipeline.html) |
-| **Cloud & Infrastructure Security** | [CVE-2026-153060 Defense: K8s CAPZ & Azure Hardening](https://blogs.redwan.work/2026/12/cve-2026-153060-defense-k8s-capz-azure.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-153060-defense-k8s-capz-azure.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
