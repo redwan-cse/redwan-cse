@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Systems & Platform Engineering** | [CVE-2026-145930: Dirty Wrap kTLS Kernel Escape](https://blogs.redwan.work/2027/01/cve-2026-145930-dirty-wrap-ktls-kernel.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2027/01/cve-2026-145930-dirty-wrap-ktls-kernel.html) |
 | **Offensive Security & Identity** | [CVE-2026-127227 Defense: Keycloak SSO Hardening](https://blogs.redwan.work/2027/01/cve-2026-127227-defense-keycloak-sso.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2027/01/cve-2026-127227-defense-keycloak-sso.html) |
 | **Offensive Security & Identity** | [CVE-2026-127227: Keycloak Broker SSO Takeover](https://blogs.redwan.work/2026/12/cve-2026-127227-keycloak-broker-sso.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-127227-keycloak-broker-sso.html) |
 | **DevSecOps** | [CVE-2026-159194 Defense: Forgejo CI Hardening](https://blogs.redwan.work/2026/12/cve-2026-159194-defense-forgejo-ci.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-159194-defense-forgejo-ci.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **Threat Research & OSINT** | [CVE-2026-138442: ServiceNow Zero-Day & KEV Brief](https://blogs.redwan.work/2026/12/cve-2026-138442-servicenow-zero-day-kev.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-138442-servicenow-zero-day-kev.html) |
 | **Systems & Platform Engineering** | [CVE-2026-145930 Defense: Dirty Wrap Hardening](https://blogs.redwan.work/2026/12/cve-2026-145930-defense-dirty-wrap.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145930-defense-dirty-wrap.html) |
 | **Systems & Platform Engineering** | [CVE-2026-145930: Dirty Wrap Linux kTLS Root Flaw](https://blogs.redwan.work/2026/12/cve-2026-145930-dirty-wrap-linux-ktls.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145930-dirty-wrap-linux-ktls.html) |
-| **Offensive Security & Identity** | [CVE-2026-132566 Defense: Kerberos DC Hardening](https://blogs.redwan.work/2026/12/cve-2026-132566-defense-kerberos-dc.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-132566-defense-kerberos-dc.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
