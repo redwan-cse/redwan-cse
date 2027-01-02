@@ -28,6 +28,7 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 <!-- RESEARCH-FEED-START -->
 | Topic / Primitive | Attack Mechanics & Threat Model | Blue Team Hardening & Detection |
 |---|---|---|
+| **Threat Research & OSINT** | [CVE-2026-159651 Defense: Anacron Linux Hardening](https://blogs.redwan.work/2027/01/cve-2026-159651-defense-anacron-linux.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2027/01/cve-2026-159651-defense-anacron-linux.html) |
 | **Threat Research & OSINT** | [CVE-2026-159651: Anacron Supply-Chain Backdoor](https://blogs.redwan.work/2027/01/cve-2026-159651-anacron-supply-chain.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2027/01/cve-2026-159651-anacron-supply-chain.html) |
 | **Systems & Platform Engineering** | [CVE-2026-145930: Dirty Wrap kTLS Kernel Escape](https://blogs.redwan.work/2027/01/cve-2026-145930-dirty-wrap-ktls-kernel.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2027/01/cve-2026-145930-dirty-wrap-ktls-kernel.html) |
 | **Offensive Security & Identity** | [CVE-2026-127227 Defense: Keycloak SSO Hardening](https://blogs.redwan.work/2027/01/cve-2026-127227-defense-keycloak-sso.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2027/01/cve-2026-127227-defense-keycloak-sso.html) |
@@ -42,7 +43,6 @@ I author comprehensive deep-dives with architecture diagrams and detection rules
 | **DFIR & Architecture** | [CVE-2026-156441: CatDV Zero-Day DFIR Analysis](https://blogs.redwan.work/2026/12/cve-2026-156441-catdv-zero-day-dfir.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-156441-catdv-zero-day-dfir.html) |
 | **Threat Research & OSINT** | [CVE-2026-138442 Defense: ServiceNow Hardening](https://blogs.redwan.work/2026/12/cve-2026-138442-defense-servicenow.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-138442-defense-servicenow.html) |
 | **Threat Research & OSINT** | [CVE-2026-138442: ServiceNow Zero-Day & KEV Brief](https://blogs.redwan.work/2026/12/cve-2026-138442-servicenow-zero-day-kev.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-138442-servicenow-zero-day-kev.html) |
-| **Systems & Platform Engineering** | [CVE-2026-145930 Defense: Dirty Wrap Hardening](https://blogs.redwan.work/2026/12/cve-2026-145930-defense-dirty-wrap.html) | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145930-defense-dirty-wrap.html) |
 <!-- RESEARCH-FEED-END -->
 
 > 📖 **Browse all 38+ in-depth research articles**: [blogs.redwan.work](https://blogs.redwan.work/)
